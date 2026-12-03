@@ -1,0 +1,44 @@
+# Data directories (generated)
+# NOTE: data/raw/, data/runbooks/, data/ground_truth/, and data/manifest.json
+# are NOT ignored — they contain required data for the dashboard to function.
+data/processed/
+
+# Models (generated)
+models/anomaly/
+models/rag_index/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment
+.venv/
+venv/
+.env*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+incidentmind.egg-info/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/

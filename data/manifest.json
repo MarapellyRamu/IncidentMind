@@ -1,0 +1,108 @@
+{
+  "generated_at": "2026-12-01T23:13:46.280731",
+  "seed": 42,
+  "config": {
+    "n_services": 5,
+    "n_logs": 10892,
+    "n_metric_records": 201600,
+    "n_deployments": 20,
+    "n_runbooks": 18,
+    "n_incidents_train": 20,
+    "n_incidents_val": 10,
+    "n_incidents_test": 10
+  },
+  "files": {
+    "topology.json": {
+      "path": "raw\\topology.json",
+      "sha256": "13bdb7df91781e6c1664975859687d898dc1b53963ab5fa932e8f65a607df0b2"
+    },
+    "logs.jsonl": {
+      "path": "raw\\logs.jsonl",
+      "sha256": "8bcd9c22dd178bd3ca0b5ded64b4847563cec6d2e4f6c3d43257361db0dc4b38"
+    },
+    "metrics.parquet": {
+      "path": "raw\\metrics.parquet",
+      "sha256": "4503dab0a317bb5213ca5229a886216fed43e6774f835823db14ce2552ef5546"
+    },
+    "deployments.jsonl": {
+      "path": "raw\\deployments.jsonl",
+      "sha256": "fa3805c96e18e5c8d0e6b84dad6a2810d6bd496a095b871c8829ce6f98f73411"
+    },
+    "incidents.jsonl": {
+      "path": "ground_truth\\incidents.jsonl",
+      "sha256": "6607dda3e8ccd7c8226ca32c49eb1e3cf044f23bda02b591dfff94f6542c9416"
+    },
+    "rb-005.md": {
+      "path": "runbooks\\rb-005.md",
+      "sha256": "f436538bae5b58a80abb4180430674e0a6138fb4ce95f7dd377f0c6f97474c11"
+    },
+    "rb-001.md": {
+      "path": "runbooks\\rb-001.md",
+      "sha256": "02f71e3e3c02988b2a15e6fee5b48e58d370d06f6adb08ddf90b15143cf9ef2c"
+    },
+    "rb-017.md": {
+      "path": "runbooks\\rb-017.md",
+      "sha256": "70c5f75a2da13e0c0a438e7290099025ad24d377e445076e0f5ba0477547034d"
+    },
+    "rb-016.md": {
+      "path": "runbooks\\rb-016.md",
+      "sha256": "f03fe9ab570ac1b8764c0c3a8243e194af693fcba680b7f0454f60066bb6c2bd"
+    },
+    "rb-014.md": {
+      "path": "runbooks\\rb-014.md",
+      "sha256": "2fc3a6f6df8e4f79a36a2946d59bf2d77979f828c5b8831fca5cd458d0e7e4f8"
+    },
+    "rb-009.md": {
+      "path": "runbooks\\rb-009.md",
+      "sha256": "d7e1aadb02dc3f1024d7f7a339853043d6f29e2b5d7a44a790516594bf7dc242"
+    },
+    "rb-018.md": {
+      "path": "runbooks\\rb-018.md",
+      "sha256": "801462ef996a8ddf11c580631c5436542dbb29a59805d45ba82afa6eb2b0bfa0"
+    },
+    "rb-015.md": {
+      "path": "runbooks\\rb-015.md",
+      "sha256": "8cab9730ef41695bc15c6ee0b0986a94265de341b6bf729c057b18aa1f9711db"
+    },
+    "rb-002.md": {
+      "path": "runbooks\\rb-002.md",
+      "sha256": "4a439c30c6fe2dc0626d794b37da32a30301606e872570a72196e4422dced031"
+    },
+    "rb-011.md": {
+      "path": "runbooks\\rb-011.md",
+      "sha256": "afd215874a79da3f63534d32546e1e42b9a57d73e03d3f011a7e7e40c2132f28"
+    },
+    "rb-007.md": {
+      "path": "runbooks\\rb-007.md",
+      "sha256": "ee9576d9eb5894a2268e74442cc9e21d0a05c40e90ab9ada9c8b9d6e2fd7860b"
+    },
+    "rb-010.md": {
+      "path": "runbooks\\rb-010.md",
+      "sha256": "cdc06a26b38b987f55a2362b94bfed823db9092824bcf0105c734df27c10cc25"
+    },
+    "rb-013.md": {
+      "path": "runbooks\\rb-013.md",
+      "sha256": "ce026d7a9043cdd7f1ea3898739cc211747180f6c45b21896d408ea9afbb0bd2"
+    },
+    "rb-003.md": {
+      "path": "runbooks\\rb-003.md",
+      "sha256": "d4e6e38dacbad72da29f12e9a1f75635fcd146a4d135c498edc378f15e55a133"
+    },
+    "rb-006.md": {
+      "path": "runbooks\\rb-006.md",
+      "sha256": "d961864687794352976a51d4e29f5236bdf3e23146265356651593b41bd96ef4"
+    },
+    "rb-008.md": {
+      "path": "runbooks\\rb-008.md",
+      "sha256": "72cc7aff505c4885496af299ceca4779292a202131a04d4b996190c4b03e243e"
+    },
+    "rb-004.md": {
+      "path": "runbooks\\rb-004.md",
+      "sha256": "ec0ead4bd4c54c3289c6b62119789e79e9c2f1f03fd887e88bcdc2133e08f108"
+    },
+    "rb-012.md": {
+      "path": "runbooks\\rb-012.md",
+      "sha256": "949d4c349759fbebb5d6c33ca5d9914e339a3387ce5d0cca2a75c64e73d71dc7"
+    }
+  }
+}

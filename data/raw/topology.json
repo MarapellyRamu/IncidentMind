@@ -1,0 +1,72 @@
+{
+  "services": [
+    {
+      "id": "api-gateway",
+      "name": "API Gateway",
+      "type": "gateway"
+    },
+    {
+      "id": "auth-service",
+      "name": "Auth Service",
+      "type": "service"
+    },
+    {
+      "id": "payment-service",
+      "name": "Payment Service",
+      "type": "service"
+    },
+    {
+      "id": "inventory-service",
+      "name": "Inventory Service",
+      "type": "service"
+    },
+    {
+      "id": "notification-service",
+      "name": "Notification Service",
+      "type": "service"
+    }
+  ],
+  "dependencies": [
+    {
+      "source": "api-gateway",
+      "target": "auth-service",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "source": "api-gateway",
+      "target": "payment-service",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "source": "api-gateway",
+      "target": "inventory-service",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "source": "api-gateway",
+      "target": "notification-service",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "source": "payment-service",
+      "target": "inventory-service",
+      "type": "CALLS"
+    },
+    {
+      "source": "payment-service",
+      "target": "notification-service",
+      "type": "CALLS"
+    },
+    {
+      "source": "inventory-service",
+      "target": "notification-service",
+      "type": "CALLS"
+    }
+  ],
+  "metadata": {
+    "generated_at": "2026-12-01T17:40:58",
+    "seed": 42,
+    "n_services": 5,
+    "n_dependencies": 7
+  }
+}
